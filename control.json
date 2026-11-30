@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 13:28:57",
+  "updated_at": "2026-11-30 13:29:04",
   "global_lock": false,
   "global_lock_reason": "",
   "branches": {
@@ -12,8 +12,8 @@
     },
     "NMS-C17F-8C6F-8344": {
       "name": "NMS BÌNH THẠNH",
-      "locked": false,
-      "lock_reason": "",
+      "locked": true,
+      "lock_reason": "Tạm khóa để kiểm tra cấu hình chi nhánh.",
       "last_rename_ts": 1795758226.462482,
       "updated_at": "27/11/2026 12:45:01"
     }
