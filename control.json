@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/11/2026 12:45:01",
+  "updated_at": "30/11/2026 12:25:53",
   "global_lock": false,
   "global_lock_reason": "",
   "branches": {
@@ -20,11 +20,11 @@
   },
   "notices": [
     {
-      "id": "noti_16a84229",
-      "date": "26/11/2026 01:29",
+      "id": "noti_cd992d6d",
+      "date": "30/11/2026 12:25",
       "target": "ALL",
-      "title": "test",
-      "body": "123"
+      "title": "Cập Nhật Giao Diện Mới",
+      "body": "Giao Diện Sự Kiện"
     }
   ],
   "commission_rules": [
