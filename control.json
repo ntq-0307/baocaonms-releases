@@ -1,5 +1,5 @@
 {
-  "updated_at": "13/12/2026 20:54:23",
+  "updated_at": "13/12/2026 20:56:44",
   "global_lock": false,
   "global_lock_reason": "Hệ thống phần mềm đang tạm khóa bảo trì bởi Admin.",
   "branches": {
@@ -13,9 +13,9 @@
     "NMS-C17F-8C6F-8344": {
       "name": "NMS BÌNH THẠNH",
       "locked": true,
-      "lock_reason": "Admin đã tạm khóa quyền sử dụng chi nhánh này.",
+      "lock_reason": "2 ly bò cho ca sáng thì mở khóa",
       "last_rename_ts": 1795758226.462482,
-      "updated_at": "13/12/2026 20:54:23"
+      "updated_at": "13/12/2026 20:56:44"
     }
   },
   "notices": [
